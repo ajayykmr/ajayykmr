@@ -3,10 +3,10 @@
 </div> -->
 
 <div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&text=Hits:&fontSize=19&fontColor=FFFFFF&fontAlign=96&fontAlignY=90&rotate=0&stroke=000000&strokeWidth=1&animation=twinkling&descSize=16&descAlign=50&descAlignY=90&textBg=false&theme=cobalt" alt="" />
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&text=Page%20Hits:&fontSize=19&fontColor=FFFFFF&fontAlign=93&fontAlignY=90&rotate=0&stroke=000000&strokeWidth=1&animation=twinkling&descSize=16&descAlign=50&descAlignY=90&textBg=false&theme=cobalt" alt="" />
   <picture>
     <source media="(max-width: 767px)" srcset="https://count.getloli.com/@:ajayykmr?theme=sketch-1&padding=4&offset=0&scale=0.22&align=top&pixelated=1&darkmode=auto">
-    <img align="right" src="https://count.getloli.com/@:ajayykmr?theme=sketch-1&padding=4&offset=0&scale=0.5&align=top&pixelated=1&darkmode=auto" alt="Hits" />
+    <img align="right" src="https://count.getloli.com/@:ajayykmr?theme=sketch-1&padding=4&offset=0&scale=0.5&align=top&pixelated=1&darkmode=auto" alt="Page hits" />
   </picture>
 </div>
 
