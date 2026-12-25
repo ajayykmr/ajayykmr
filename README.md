@@ -3,58 +3,25 @@
 </div> -->
 
 <div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&text=Visitors%20Count:&fontSize=19&fontColor=FFFFFF&fontAlign=91&fontAlignY=90&rotate=0&stroke=000000&strokeWidth=1&animation=twinkling&descSize=16&descAlign=50&descAlignY=90&textBg=false&theme=cobalt"  />
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&text=Visitors%20Count:&fontSize=19&fontColor=FFFFFF&fontAlign=91&fontAlignY=90&rotate=0&stroke=000000&strokeWidth=1&animation=twinkling&descSize=16&descAlign=50&descAlignY=90&textBg=false&theme=cobalt" alt="" />
+  <picture>
+    <source media="(max-width: 767px)" srcset="https://count.getloli.com/@:ajayykmr?theme=sketch-1&padding=4&offset=0&scale=0.22&align=top&pixelated=1&darkmode=auto">
+    <img align="right" src="https://count.getloli.com/@:ajayykmr?theme=sketch-1&padding=4&offset=0&scale=0.5&align=top&pixelated=1&darkmode=auto" alt="Visitor count" />
+  </picture>
 </div>
-
-###
-
-<img align="right" src="https://count.getloli.com/@:ajayykmr?theme=sketch-1&padding=4&offset=0&scale=0.5&align=top&pixelated=1&darkmode=auto"  />
 
 ###
 
 <div align="left">
-
-  <a href="https://www.linkedin.com/in/ajayykmr/" target="_blank" rel="noopener noreferrer">
-    <img 
-      src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white" 
-      alt="LinkedIn"
-      height="32"
-    />
-  </a>
-
-  <a href="https://github.com/ajayykmr" target="_blank" rel="noopener noreferrer">
-    <img 
-      src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" 
-      alt="GitHub"
-      height="32"
-    />
-  </a>
-
-  <a href="mailto:01ajay01kumar@gmail.com" target="_blank" rel="noopener noreferrer">
-    <img 
-      src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" 
-      alt="Gmail"
-      height="32"
-    />
-  </a>
-
-  <a href="https://ajayykmr.com/" target="_blank" rel="noopener noreferrer">
-    <img 
-      src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" 
-      alt="Portfolio"
-      height="32"
-    />
-  </a>
-
+  <a href="https://www.linkedin.com/in/ajayykmr/" target="_blank" rel="noopener noreferrer"><picture><source media="(max-width: 767px)" srcset="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=flat&logo=linkedin&logoColor=white"><img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></picture></a>
+  <a href="https://github.com/ajayykmr" target="_blank" rel="noopener noreferrer"><picture><source media="(max-width: 767px)" srcset="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></picture></a>
+  <a href="mailto:01ajay01kumar@gmail.com" target="_blank" rel="noopener noreferrer"><picture><source media="(max-width: 767px)" srcset="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></picture></a>
+  <a href="https://ajayykmr.com/" target="_blank" rel="noopener noreferrer"><picture><source media="(max-width: 767px)" srcset="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></picture></a>
 </div>
-
-###
 
 <br clear="both">
 
 I'm a software engineer in Bengaluru. I work on backend systems and the infrastructure they run on: Go services, Kubernetes, and LLM inference.
-
-<br>
 
 <!-- <div align="center">
   <img src="https://skillicons.dev/icons?i=mongodb" height="100" alt="mongodb logo"  />
@@ -79,12 +46,11 @@ I'm a software engineer in Bengaluru. I work on backend systems and the infrastr
 <div align="center">
   <img
     src="https://skillicons.dev/icons?i=go,python,kubernetes,docker,postgres,kafka,redis,aws,gcp&perline=9&theme=dark"
-    width="720"
+    width="480"
     alt="Go, Python, Kubernetes, Docker, PostgreSQL, Kafka, Redis, AWS, GCP"
   />
 </div>
 
-<br>
 <br>
 
 <picture>
