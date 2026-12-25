@@ -1,20 +1,96 @@
-### Hi, I'm Ajay
+<!-- <div>
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&text=Visitors%20Count:&fontSize=19&fontColor=FFFFFF&fontAlign=91&fontAlignY=90&rotate=0&stroke=000000&strokeWidth=1&animation=twinkling&descSize=16&descAlign=50&descAlignY=90&textBg=false&color=gradient"  />
+</div> -->
 
-I'm a software engineer in Bengaluru. I work on backend systems and the infrastructure they run on, currently LLM inference at AI Fabrik: Go services, Kubernetes, and vLLM on GPU nodes.
+<div>
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&text=Visitors%20Count:&fontSize=19&fontColor=FFFFFF&fontAlign=91&fontAlignY=90&rotate=0&stroke=000000&strokeWidth=1&animation=twinkling&descSize=16&descAlign=50&descAlignY=90&textBg=false&theme=cobalt"  />
+</div>
 
-[Website](https://ajayykmr.com) · [LinkedIn](https://www.linkedin.com/in/ajayykmr/) · [Email](mailto:01ajay01kumar@gmail.com)
+###
 
-**Some things I've built**
+<img align="right" src="https://count.getloli.com/@:ajayykmr?theme=sketch-1&padding=4&offset=0&scale=0.5&align=top&pixelated=1&darkmode=auto"  />
 
-- [iiot_gateway](https://github.com/ajayykmr/iiot_gateway): takes machine data over HTTP and MQTT and forwards it to Kafka. [edge_simulator_go](https://github.com/ajayykmr/edge_simulator_go) generates the test data.
-- [messaging-service-go](https://github.com/ajayykmr/messaging-service-go): Kafka workers that send email, SMS and WhatsApp messages.
-- [rssagg-go](https://github.com/ajayykmr/rssagg-go): RSS aggregator API, with a [Flutter client](https://github.com/ajayykmr/rssagg-flutter).
-- [q6ctl](https://github.com/ajayykmr/q6ctl): sets up my TV over adb.
+###
 
-<img src="https://skillicons.dev/icons?i=go,python,kubernetes,docker,postgres,kafka,redis,aws,gcp" alt="Go, Python, Kubernetes, Docker, PostgreSQL, Kafka, Redis, AWS, GCP" height="40" />
+<div align="left">
+
+  <a href="https://www.linkedin.com/in/ajayykmr/" target="_blank" rel="noopener noreferrer">
+    <img 
+      src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white" 
+      alt="LinkedIn"
+      height="32"
+    />
+  </a>
+
+  <a href="https://github.com/ajayykmr" target="_blank" rel="noopener noreferrer">
+    <img 
+      src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" 
+      alt="GitHub"
+      height="32"
+    />
+  </a>
+
+  <a href="mailto:01ajay01kumar@gmail.com" target="_blank" rel="noopener noreferrer">
+    <img 
+      src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" 
+      alt="Gmail"
+      height="32"
+    />
+  </a>
+
+  <a href="https://ajayykmr.com/" target="_blank" rel="noopener noreferrer">
+    <img 
+      src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" 
+      alt="Portfolio"
+      height="32"
+    />
+  </a>
+
+</div>
+
+###
+
+<br clear="both">
+
+I'm a software engineer in Bengaluru. I work on backend systems and the infrastructure they run on: Go services, Kubernetes, and LLM inference.
+
+<br>
+
+<!-- <div align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb" height="100" alt="mongodb logo"  />
+  <img width="18" />
+  <img src="https://skillicons.dev/icons?i=postgres" height="100" alt="postgresql logo"  />
+  <img width="18" />
+  <img src="https://skillicons.dev/icons?i=aws" height="100" alt="amazonwebservices logo"  />
+  <img width="18" />
+  <img src="https://skillicons.dev/icons?i=gcp" height="100" alt="googlecloud logo"  />
+  <img width="18" />
+  <img src="https://skillicons.dev/icons?i=go" height="100" alt="go logo"  />
+  <img width="18" />
+  <img src="https://skillicons.dev/icons?i=docker" height="100" alt="docker logo"  />
+  <img width="18" />
+  <img src="https://skillicons.dev/icons?i=kafka" height="100" alt="apachekafka logo"  />
+  <img width="18" />
+  <img src="https://skillicons.dev/icons?i=redis" height="100" alt="redis logo"  />
+  <img width="18" />
+  <img src="https://skillicons.dev/icons?i=flutter" height="100" alt="flutter logo"  />
+</div> -->
+
+<div align="center">
+  <img
+    src="https://skillicons.dev/icons?i=go,python,kubernetes,docker,postgres,kafka,redis,aws,gcp&perline=9&theme=dark"
+    width="720"
+    alt="Go, Python, Kubernetes, Docker, PostgreSQL, Kafka, Redis, AWS, GCP"
+  />
+</div>
+
+<br>
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ajayykmr/ajayykmr/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ajayykmr/ajayykmr/output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man playing through my GitHub contribution graph" src="https://raw.githubusercontent.com/ajayykmr/ajayykmr/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/ajayykmr/ajayykmr/output/pacman-contribution-graph.svg">
 </picture>
+
+###
